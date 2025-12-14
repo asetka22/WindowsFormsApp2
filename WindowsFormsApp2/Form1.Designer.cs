@@ -48,12 +48,14 @@
             this.TxtIme = new System.Windows.Forms.TextBox();
             this.Label1 = new System.Windows.Forms.Label();
             this.btnPotvrdi = new System.Windows.Forms.Button();
+            this.mcKalendar = new System.Windows.Forms.MonthCalendar();
             ((System.ComponentModel.ISupportInitialize)(this.Nuplspit)).BeginInit();
             this.SuspendLayout();
             // 
             // LbFakultet
             // 
             this.LbFakultet.FormattingEnabled = true;
+            this.LbFakultet.ItemHeight = 16;
             this.LbFakultet.Items.AddRange(new object[] {
             "FESB",
             "PMF",
@@ -62,26 +64,29 @@
             "Građevinski",
             "Medicinski",
             "DIF"});
-            this.LbFakultet.Location = new System.Drawing.Point(66, 189);
+            this.LbFakultet.Location = new System.Drawing.Point(88, 233);
+            this.LbFakultet.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.LbFakultet.Name = "LbFakultet";
-            this.LbFakultet.Size = new System.Drawing.Size(124, 69);
+            this.LbFakultet.Size = new System.Drawing.Size(164, 84);
             this.LbFakultet.TabIndex = 39;
             // 
             // Label8
             // 
             this.Label8.AutoSize = true;
-            this.Label8.Location = new System.Drawing.Point(12, 186);
+            this.Label8.Location = new System.Drawing.Point(16, 229);
+            this.Label8.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.Label8.Name = "Label8";
-            this.Label8.Size = new System.Drawing.Size(48, 13);
+            this.Label8.Size = new System.Drawing.Size(57, 16);
             this.Label8.TabIndex = 38;
             this.Label8.Text = "Fakultet:";
             // 
             // rbMusko
             // 
             this.rbMusko.AutoSize = true;
-            this.rbMusko.Location = new System.Drawing.Point(119, 166);
+            this.rbMusko.Location = new System.Drawing.Point(159, 204);
+            this.rbMusko.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.rbMusko.Name = "rbMusko";
-            this.rbMusko.Size = new System.Drawing.Size(57, 17);
+            this.rbMusko.Size = new System.Drawing.Size(68, 20);
             this.rbMusko.TabIndex = 37;
             this.rbMusko.TabStop = true;
             this.rbMusko.Text = "Muško";
@@ -90,9 +95,10 @@
             // rbZensko
             // 
             this.rbZensko.AutoSize = true;
-            this.rbZensko.Location = new System.Drawing.Point(52, 166);
+            this.rbZensko.Location = new System.Drawing.Point(69, 204);
+            this.rbZensko.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.rbZensko.Name = "rbZensko";
-            this.rbZensko.Size = new System.Drawing.Size(61, 17);
+            this.rbZensko.Size = new System.Drawing.Size(73, 20);
             this.rbZensko.TabIndex = 36;
             this.rbZensko.TabStop = true;
             this.rbZensko.Text = "Žensko";
@@ -101,51 +107,57 @@
             // Label7
             // 
             this.Label7.AutoSize = true;
-            this.Label7.Location = new System.Drawing.Point(15, 166);
+            this.Label7.Location = new System.Drawing.Point(20, 204);
+            this.Label7.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.Label7.Name = "Label7";
-            this.Label7.Size = new System.Drawing.Size(31, 13);
+            this.Label7.Size = new System.Drawing.Size(38, 16);
             this.Label7.TabIndex = 35;
             this.Label7.Text = "Spol:";
             // 
             // MaskedTextBox1
             // 
-            this.MaskedTextBox1.Location = new System.Drawing.Point(61, 136);
+            this.MaskedTextBox1.Location = new System.Drawing.Point(81, 167);
+            this.MaskedTextBox1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.MaskedTextBox1.Mask = "(900) 000-00-00";
             this.MaskedTextBox1.Name = "MaskedTextBox1";
-            this.MaskedTextBox1.Size = new System.Drawing.Size(100, 20);
+            this.MaskedTextBox1.Size = new System.Drawing.Size(132, 22);
             this.MaskedTextBox1.TabIndex = 34;
             // 
             // Label6
             // 
             this.Label6.AutoSize = true;
-            this.Label6.Location = new System.Drawing.Point(12, 139);
+            this.Label6.Location = new System.Drawing.Point(16, 171);
+            this.Label6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.Label6.Name = "Label6";
-            this.Label6.Size = new System.Drawing.Size(43, 13);
+            this.Label6.Size = new System.Drawing.Size(53, 16);
             this.Label6.TabIndex = 33;
             this.Label6.Text = "Mobilni:";
             // 
             // Nuplspit
             // 
-            this.Nuplspit.Location = new System.Drawing.Point(109, 113);
+            this.Nuplspit.Location = new System.Drawing.Point(145, 139);
+            this.Nuplspit.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Nuplspit.Name = "Nuplspit";
-            this.Nuplspit.Size = new System.Drawing.Size(68, 20);
+            this.Nuplspit.Size = new System.Drawing.Size(91, 22);
             this.Nuplspit.TabIndex = 32;
             // 
             // Label5
             // 
             this.Label5.AutoSize = true;
-            this.Label5.Location = new System.Drawing.Point(11, 113);
+            this.Label5.Location = new System.Drawing.Point(15, 139);
+            this.Label5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.Label5.Name = "Label5";
-            this.Label5.Size = new System.Drawing.Size(95, 13);
+            this.Label5.Size = new System.Drawing.Size(118, 16);
             this.Label5.TabIndex = 31;
             this.Label5.Text = "Ukupan broj ispita:";
             // 
             // CbC
             // 
             this.CbC.AutoSize = true;
-            this.CbC.Location = new System.Drawing.Point(187, 89);
+            this.CbC.Location = new System.Drawing.Point(249, 110);
+            this.CbC.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.CbC.Name = "CbC";
-            this.CbC.Size = new System.Drawing.Size(33, 17);
+            this.CbC.Size = new System.Drawing.Size(38, 20);
             this.CbC.TabIndex = 30;
             this.CbC.Text = "C";
             this.CbC.UseVisualStyleBackColor = true;
@@ -153,9 +165,10 @@
             // CbB
             // 
             this.CbB.AutoSize = true;
-            this.CbB.Location = new System.Drawing.Point(148, 89);
+            this.CbB.Location = new System.Drawing.Point(197, 110);
+            this.CbB.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.CbB.Name = "CbB";
-            this.CbB.Size = new System.Drawing.Size(33, 17);
+            this.CbB.Size = new System.Drawing.Size(38, 20);
             this.CbB.TabIndex = 29;
             this.CbB.Text = "B";
             this.CbB.UseVisualStyleBackColor = true;
@@ -163,9 +176,10 @@
             // CbA
             // 
             this.CbA.AutoSize = true;
-            this.CbA.Location = new System.Drawing.Point(109, 88);
+            this.CbA.Location = new System.Drawing.Point(145, 108);
+            this.CbA.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.CbA.Name = "CbA";
-            this.CbA.Size = new System.Drawing.Size(33, 17);
+            this.CbA.Size = new System.Drawing.Size(38, 20);
             this.CbA.TabIndex = 28;
             this.CbA.Text = "A";
             this.CbA.UseVisualStyleBackColor = true;
@@ -173,25 +187,28 @@
             // Label4
             // 
             this.Label4.AutoSize = true;
-            this.Label4.Location = new System.Drawing.Point(11, 88);
+            this.Label4.Location = new System.Drawing.Point(15, 108);
+            this.Label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.Label4.Name = "Label4";
-            this.Label4.Size = new System.Drawing.Size(92, 13);
+            this.Label4.Size = new System.Drawing.Size(114, 16);
             this.Label4.TabIndex = 27;
             this.Label4.Text = "Vozačka dozvola:";
             // 
             // DateTimePicker1
             // 
-            this.DateTimePicker1.Location = new System.Drawing.Point(88, 60);
+            this.DateTimePicker1.Location = new System.Drawing.Point(117, 74);
+            this.DateTimePicker1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.DateTimePicker1.Name = "DateTimePicker1";
-            this.DateTimePicker1.Size = new System.Drawing.Size(202, 20);
+            this.DateTimePicker1.Size = new System.Drawing.Size(268, 22);
             this.DateTimePicker1.TabIndex = 26;
             // 
             // Label3
             // 
             this.Label3.AutoSize = true;
-            this.Label3.Location = new System.Drawing.Point(11, 60);
+            this.Label3.Location = new System.Drawing.Point(15, 74);
+            this.Label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.Label3.Name = "Label3";
-            this.Label3.Size = new System.Drawing.Size(80, 13);
+            this.Label3.Size = new System.Drawing.Size(98, 16);
             this.Label3.TabIndex = 25;
             this.Label3.Text = "Datum rođenja:";
             // 
@@ -205,50 +222,66 @@
             "Zadar",
             "Imotski",
             "Sinj"});
-            this.cbMjestoRodenja.Location = new System.Drawing.Point(89, 32);
+            this.cbMjestoRodenja.Location = new System.Drawing.Point(119, 39);
+            this.cbMjestoRodenja.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.cbMjestoRodenja.Name = "cbMjestoRodenja";
-            this.cbMjestoRodenja.Size = new System.Drawing.Size(201, 21);
+            this.cbMjestoRodenja.Size = new System.Drawing.Size(267, 24);
             this.cbMjestoRodenja.TabIndex = 24;
             // 
             // Label2
             // 
             this.Label2.AutoSize = true;
-            this.Label2.Location = new System.Drawing.Point(11, 35);
+            this.Label2.Location = new System.Drawing.Point(15, 43);
+            this.Label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.Label2.Name = "Label2";
-            this.Label2.Size = new System.Drawing.Size(79, 13);
+            this.Label2.Size = new System.Drawing.Size(99, 16);
             this.Label2.TabIndex = 23;
             this.Label2.Text = "Mjesto rodenja:";
             // 
             // TxtIme
             // 
-            this.TxtIme.Location = new System.Drawing.Point(89, 6);
+            this.TxtIme.Location = new System.Drawing.Point(119, 7);
+            this.TxtIme.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.TxtIme.Name = "TxtIme";
-            this.TxtIme.Size = new System.Drawing.Size(200, 20);
+            this.TxtIme.Size = new System.Drawing.Size(265, 22);
             this.TxtIme.TabIndex = 22;
             // 
             // Label1
             // 
             this.Label1.AutoSize = true;
-            this.Label1.Location = new System.Drawing.Point(12, 9);
+            this.Label1.Location = new System.Drawing.Point(16, 11);
+            this.Label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.Label1.Name = "Label1";
-            this.Label1.Size = new System.Drawing.Size(71, 13);
+            this.Label1.Size = new System.Drawing.Size(89, 16);
             this.Label1.TabIndex = 21;
             this.Label1.Text = "Ime i prezime:";
             // 
             // btnPotvrdi
             // 
-            this.btnPotvrdi.Location = new System.Drawing.Point(187, 189);
+            this.btnPotvrdi.Location = new System.Drawing.Point(260, 233);
+            this.btnPotvrdi.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnPotvrdi.Name = "btnPotvrdi";
-            this.btnPotvrdi.Size = new System.Drawing.Size(75, 69);
+            this.btnPotvrdi.Size = new System.Drawing.Size(100, 85);
             this.btnPotvrdi.TabIndex = 40;
             this.btnPotvrdi.Text = "Potvrdi";
             this.btnPotvrdi.UseVisualStyleBackColor = true;
+            this.btnPotvrdi.Click += new System.EventHandler(this.btnPotvrdi_Click);
+            // 
+            // mcKalendar
+            // 
+            this.mcKalendar.CalendarDimensions = new System.Drawing.Size(1, 2);
+            this.mcKalendar.Dock = System.Windows.Forms.DockStyle.Right;
+            this.mcKalendar.Location = new System.Drawing.Point(833, 0);
+            this.mcKalendar.Name = "mcKalendar";
+            this.mcKalendar.TabIndex = 41;
+            this.mcKalendar.DateChanged += new System.Windows.Forms.DateRangeEventHandler(this.mcKalendar_DateChanged);
             // 
             // Form1
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(1067, 554);
+            this.Controls.Add(this.mcKalendar);
             this.Controls.Add(this.btnPotvrdi);
             this.Controls.Add(this.LbFakultet);
             this.Controls.Add(this.Label8);
@@ -269,6 +302,7 @@
             this.Controls.Add(this.Label2);
             this.Controls.Add(this.TxtIme);
             this.Controls.Add(this.Label1);
+            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "Form1";
             this.Text = "Form1";
             ((System.ComponentModel.ISupportInitialize)(this.Nuplspit)).EndInit();
@@ -299,6 +333,7 @@
         internal System.Windows.Forms.TextBox TxtIme;
         internal System.Windows.Forms.Label Label1;
         private System.Windows.Forms.Button btnPotvrdi;
+        private System.Windows.Forms.MonthCalendar mcKalendar;
     }
 }
 
